@@ -3,6 +3,7 @@ Welcome to the Pyspark_Tutorial wiki!
 If you have faced issues with Conda install like I did, burned out trying all solutions online, follow below steps using PIP install
 
 How to Install and Run PySpark in Jupyter Notebook on Windows
+Pre-requisite : JAVA 10 and above doesnt support. Install Java 7 0r 8 and set its ENV path JAVA_HOME. Dont have to uninstall current version.
 1. Download Apache Spark pre-built for Apache hadoop
 2. Install Python 3. Use custom install and make sure check python path to be added to ENV
 3. Latest version of Python comes with PIP. If your version doesnt, install pip=> python get-pip.py
