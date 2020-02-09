@@ -1,6 +1,6 @@
 Welcome to the Pyspark_Tutorial wiki!
 
-If you have faced issues with Conda install, follow below steps using PIP install
+If you have faced issues with Conda install like I did, burned out trying all solutions online, follow below steps using PIP install
 
 How to Install and Run PySpark in Jupyter Notebook on Windows
 1. Download Apache Spark pre-built for Apache hadoop
